@@ -6,7 +6,7 @@ function display_notification() {
     var Notification = {
         version: 18,
         type: 'info',
-        message: '<a href="http://forums.pineboxentertainment.com/">Welcome new Doomtown players, join the community forums!</a>'
+        message: '<a href="https://discord.com/invite/egUUWKH" target="_blank">Welcome new Doomtown players, join the community Discord!</a>'
     };
     var localStorageNotification = parseInt(localStorage.getItem('notification'));
     if (localStorageNotification >= Notification.version) return;
